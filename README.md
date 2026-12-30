@@ -6,9 +6,9 @@ A tiny RAM cleaner for Windows, written in x86 assembly (MASM). It leaves busy a
 
 ## Launch
 
-Build `RamCleaner.exe` as described [below](#build-it-yourself), then double-click it.
+Download `RamCleaner.exe` from the [Releases page](https://github.com/Praisser/RamCleaner/releases), then double-click it. You can also [build it yourself](#build-it-yourself).
 
-If you copy it to another PC, Windows may say "Windows protected your PC", because the file is not signed. Choose **More info**, then **Run anyway**.
+Windows may say "Windows protected your PC", because the file is not signed. Choose **More info**, then **Run anyway**.
 
 ## Buttons
 
